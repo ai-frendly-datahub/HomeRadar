@@ -1,6 +1,6 @@
 {
   "category": "home",
-  "generated_at": "2026-12-01T17:06:02.381439+00:00",
+  "generated_at": "2026-12-02T22:26:16.491761+00:00",
   "summary": {
     "total_sources": 30,
     "enabled_sources": 11,
@@ -43,7 +43,7 @@
       "onbid_auction"
     ],
     "not_tracked_sources": 7,
-    "verification_state_count": 5723,
+    "verification_state_count": 5871,
     "verification_review_sample_count": 20,
     "daily_review_item_count": 37,
     "official_primary_status": "blocked_missing_env",
@@ -62,210 +62,210 @@
       "ONBID_API_KEY",
       "SUBSCRIPTION_API_KEY"
     ],
-    "corroboration_only_items": 4074,
+    "corroboration_only_items": 4176,
     "official_primary_items": 0
   },
   "verification_states": {
-    "corroboration_requires_official_source": 1116,
-    "market_corroboration_requires_official_source": 4074,
-    "no_operational_event": 533
+    "corroboration_requires_official_source": 1149,
+    "market_corroboration_requires_official_source": 4176,
+    "no_operational_event": 546
   },
   "verification_review_samples": [
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70283",
-      "title": "10월 말 기준 전국 미분양 6만7,412호",
-      "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T16:50:21+00:00",
-      "verification_state": "market_corroboration_requires_official_source",
-      "verification_role": "market_corroboration",
-      "merge_policy": "cannot_override_official_transaction",
-      "event_model": "market_context"
-    },
-    {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70282",
-      "title": "가락미륭아파트 재건축조합 계단실을 이용한 부속실 제연시스템 심의업체 선정 입찰공고",
-      "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T16:29:23+00:00",
-      "verification_state": "market_corroboration_requires_official_source",
-      "verification_role": "market_corroboration",
-      "merge_policy": "cannot_override_official_transaction",
-      "event_model": "market_context"
-    },
-    {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70281",
-      "title": "신림1재정비촉진구역 재개발조합 광고홍보 업무 대행업체 선정 입찰공고",
-      "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T16:27:11+00:00",
-      "verification_state": "market_corroboration_requires_official_source",
-      "verification_role": "market_corroboration",
-      "merge_policy": "cannot_override_official_transaction",
-      "event_model": "market_context"
-    },
-    {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70280",
-      "title": "우신빌라 재건축조합 협력업체(법무사) 선정 입찰공고",
-      "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T16:25:21+00:00",
-      "verification_state": "market_corroboration_requires_official_source",
-      "verification_role": "market_corroboration",
-      "merge_policy": "cannot_override_official_transaction",
-      "event_model": "market_context"
-    },
-    {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70279",
-      "title": "연수·선학 노후계획도시 정비 정책간담회 열려",
-      "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T16:10:52+00:00",
-      "verification_state": "market_corroboration_requires_official_source",
-      "verification_role": "market_corroboration",
-      "merge_policy": "cannot_override_official_transaction",
-      "event_model": "market_context"
-    },
-    {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70278",
-      "title": "IPARK현대산업개발 강민석 대표, 취임 첫 행보는?",
-      "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T16:02:27+00:00",
-      "verification_state": "market_corroboration_requires_official_source",
-      "verification_role": "market_corroboration",
-      "merge_policy": "cannot_override_official_transaction",
-      "event_model": "market_context"
-    },
-    {
-      "url": "https://www.sedaily.com/article/20120988",
-      "title": "관리비 0원 믿고 계약했는데 “매달 6만원 내라”…청년들 노린 부동산 허위광고 실태",
+      "url": "https://www.sedaily.com/article/20122071",
+      "title": "김포~강남 직결·위례신사선 하남 연장에 출근길 바뀌나[코주부]",
       "source_id": "sedaily_realestate",
-      "published_at": "2026-12-01T16:00:05+00:00",
+      "published_at": "2026-12-02T21:49:43+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
       "event_model": "market_context"
     },
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70277",
-      "title": "강변강서, 시공권 두고 IPARK현산 vs 자이에스앤디 성사",
-      "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T15:59:43+00:00",
+      "url": "https://www.sedaily.com/article/20122014",
+      "title": "깊어지는 거래절벽...11월 서울 집합건물 매매 30% 뚝",
+      "source_id": "sedaily_realestate",
+      "published_at": "2026-12-02T21:43:05+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
       "event_model": "market_context"
     },
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70276",
-      "title": "한국부동산원, ‘부동산테크’ 전면 개편",
-      "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T15:53:00+00:00",
+      "url": "https://www.sedaily.com/article/20122067",
+      "title": "달랑 아파트 한 채 있는데 “종부세 1524만원”…어디 살길래 “제발 집값 좀 잡아주세요”",
+      "source_id": "sedaily_realestate",
+      "published_at": "2026-12-02T21:23:41+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
       "event_model": "market_context"
     },
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70275",
-      "title": "우신빌라 재건축조합 협력업체(석면 사전조사 및 농도측정(비산측정 포함)) 선정 입찰공고",
-      "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T15:30:33+00:00",
+      "url": "https://www.sedaily.com/article/20122008",
+      "title": "공공이 ‘세 낀 아파트’도 산다…무주택자에 최장 20년 임대 [집슐랭]",
+      "source_id": "sedaily_realestate",
+      "published_at": "2026-12-02T20:15:05+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
       "event_model": "market_context"
     },
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70274",
-      "title": "우신빌라 재건축조합 협력업체(소공원 및 지하주차장 장애물 없는 생활환경(BF)인증) 선정 입찰공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70322",
+      "title": "남산타운 리모델링 조합설립 6번 반려… 중구가 행안부장관상 받은 이유는?",
       "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T15:28:38+00:00",
+      "published_at": "2026-12-02T15:51:34+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
       "event_model": "market_context"
     },
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70273",
-      "title": "오세훈 “공급절벽 해소가 핵심… `31년까지 정비사업 31만호 착공”",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70320",
+      "title": "미아3구역 가로주택조합 소방·전기·정보통신공사 감리용역 협력업체 선정 입찰공고",
       "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T15:04:33+00:00",
+      "published_at": "2026-12-02T15:43:22+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
       "event_model": "market_context"
     },
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70272",
-      "title": "평촌 꿈마을 민백블럭 통합재건축사업 법무사 선정 입찰공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70319",
+      "title": "목동9단지아파트 재건축사업 토지등소유자 전체회의 대행용역 업체 선정 입찰공고",
       "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T14:57:29+00:00",
+      "published_at": "2026-12-02T15:41:00+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
       "event_model": "market_context"
     },
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70271",
-      "title": "광안동373블럭 가로주택사업 명도소송 등 협력업체 선정 입찰공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70318",
+      "title": "공덕8구역 재개발조합 설계공모(현상설계) 응모공고",
       "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T14:55:33+00:00",
+      "published_at": "2026-12-02T15:39:12+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
       "event_model": "market_context"
     },
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70270",
-      "title": "군자주공11,12단지 재건축조합 추진위원회 협력업체(법무사) 선정 입찰공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70317",
+      "title": "초읍1구역 재개발조합 공사비 검증을 위한 용역업체 선정 입찰공고",
       "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T14:53:08+00:00",
+      "published_at": "2026-12-02T15:36:56+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
       "event_model": "market_context"
     },
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70269",
-      "title": "반포미도1차아파트 재건축조합 시공자 선정 입찰공고(재공고)",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70316",
+      "title": "초읍1구역 재개발조합 관리처분계획의 타당성 검증 대행 용역업체 선정 입찰공고",
       "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T14:51:19+00:00",
+      "published_at": "2026-12-02T15:35:15+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
       "event_model": "market_context"
     },
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70268",
-      "title": "전농제12구역 재개발조합 법무업무 협력업체 법무사 선정 입찰공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70315",
+      "title": "현우산호맨션 소규모재건축조합 시공자 선정 입찰공고",
       "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T14:49:54+00:00",
+      "published_at": "2026-12-02T15:33:01+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
       "event_model": "market_context"
     },
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70267",
-      "title": "전농제12구역 재개발조합 정비기반시설 공사비 및 임대주택 매각금액 산출, 무상양도 매수협의 업무 협력업체 선정 입찰공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70314",
+      "title": "여의도진주, DL이앤씨 단독 참여로 유찰… 시공자 재공고",
       "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T14:48:22+00:00",
+      "published_at": "2026-12-02T14:48:13+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
       "event_model": "market_context"
     },
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70266",
-      "title": "원대동1가 가로주택조합 시공자 우선협상대상자 선정 입찰공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70313",
+      "title": "국토부, 집값 띄우기 등 허위거래 막는다",
       "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T14:45:59+00:00",
+      "published_at": "2026-12-02T14:45:56+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
       "event_model": "market_context"
     },
     {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70265",
-      "title": "목화아파트 재건축조합 임대주택 매매가격 산정 및 협의 등 협력업체 선정 입찰공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70312",
+      "title": "여의도 진주아파트 재건축조합 시공자 선정 입찰 재공고(2차)",
       "source_id": "housing_economy_news",
-      "published_at": "2026-12-01T14:44:36+00:00",
+      "published_at": "2026-12-02T14:36:55+00:00",
+      "verification_state": "market_corroboration_requires_official_source",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "event_model": "market_context"
+    },
+    {
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70311",
+      "title": "광진구, 이달 11일 주거정비사업 아카데미 개최",
+      "source_id": "housing_economy_news",
+      "published_at": "2026-12-02T14:30:36+00:00",
+      "verification_state": "market_corroboration_requires_official_source",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "event_model": "market_context"
+    },
+    {
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70310",
+      "title": "범일1구역, 재개발 추진위원회 승인",
+      "source_id": "housing_economy_news",
+      "published_at": "2026-12-02T14:15:40+00:00",
+      "verification_state": "market_corroboration_requires_official_source",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "event_model": "market_context"
+    },
+    {
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70309",
+      "title": "익산 청솔아파트, 공사 중단 위기 딛고 준공인가",
+      "source_id": "housing_economy_news",
+      "published_at": "2026-12-02T14:01:33+00:00",
+      "verification_state": "market_corroboration_requires_official_source",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "event_model": "market_context"
+    },
+    {
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70308",
+      "title": "염창우성1·2차·삼천리, 재건축 추정비례율 102.46% 산정",
+      "source_id": "housing_economy_news",
+      "published_at": "2026-12-02T13:49:33+00:00",
+      "verification_state": "market_corroboration_requires_official_source",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "event_model": "market_context"
+    },
+    {
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70307",
+      "title": "LH, 내년 역대 최대 규모 64조8,000억원 투자계획 수립",
+      "source_id": "housing_economy_news",
+      "published_at": "2026-12-02T13:48:06+00:00",
+      "verification_state": "market_corroboration_requires_official_source",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "event_model": "market_context"
+    },
+    {
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70305",
+      "title": "GS건설, 송파한양2차 재건축 공급계약 체결",
+      "source_id": "housing_economy_news",
+      "published_at": "2026-12-02T13:21:18+00:00",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
@@ -358,12 +358,12 @@
       "freshness_sla_days": null,
       "event_date_field": "",
       "observed_date_field": "",
-      "item_count": 1649,
-      "latest_event_at": "2026-12-01T10:38:01+00:00",
-      "latest_observed_at": "2026-12-01T17:05:08.916161+00:00",
-      "age_days": 0.27,
-      "latest_title": "원베일리 18억 ‘뚝’ 한남더힐 27억 ‘쑥’…극과 극 서울 집값 [손품브리핑]",
-      "latest_url": "https://www.mk.co.kr/news/realestate/12223202"
+      "item_count": 1695,
+      "latest_event_at": "2026-12-02T20:30:00+00:00",
+      "latest_observed_at": "2026-12-02T22:25:21.558709+00:00",
+      "age_days": 0.08,
+      "latest_title": "“올해 힘든가요? 내년은 무서워져요” … ‘보통의 세금’ 된 종부세 대응법",
+      "latest_url": "https://www.mk.co.kr/news/realestate/12224040"
     },
     {
       "source_id": "hankyung_realestate",
@@ -381,12 +381,12 @@
       "freshness_sla_days": null,
       "event_date_field": "",
       "observed_date_field": "",
-      "item_count": 831,
-      "latest_event_at": "2026-12-01T08:47:11+00:00",
-      "latest_observed_at": "2026-12-01T17:05:09.963099+00:00",
-      "age_days": 0.35,
-      "latest_title": "창릉·대곡에 5만가구 대기…'일자리 없는 공급'에 갇힌 일산",
-      "latest_url": "https://www.hankyung.com/article/2026120126301"
+      "item_count": 853,
+      "latest_event_at": "2026-12-02T09:25:12+00:00",
+      "latest_observed_at": "2026-12-02T22:25:22.972561+00:00",
+      "age_days": 0.54,
+      "latest_title": "시세 95%로 최장 20년 거주…입주 문턱도 낮춰 세입자 숨통",
+      "latest_url": "https://www.hankyung.com/article/2026120254811"
     },
     {
       "source_id": "korea_policy_news",
@@ -657,12 +657,12 @@
       "freshness_sla_days": null,
       "event_date_field": "",
       "observed_date_field": "",
-      "item_count": 605,
-      "latest_event_at": "2026-12-01T16:00:05+00:00",
-      "latest_observed_at": "2026-12-01T17:05:11.921266+00:00",
-      "age_days": 0.05,
-      "latest_title": "관리비 0원 믿고 계약했는데 “매달 6만원 내라”…청년들 노린 부동산 허위광고 실태",
-      "latest_url": "https://www.sedaily.com/article/20120988"
+      "item_count": 620,
+      "latest_event_at": "2026-12-02T21:49:43+00:00",
+      "latest_observed_at": "2026-12-02T22:25:25.160901+00:00",
+      "age_days": 0.03,
+      "latest_title": "김포~강남 직결·위례신사선 하남 연장에 출근길 바뀌나[코주부]",
+      "latest_url": "https://www.sedaily.com/article/20122071"
     },
     {
       "source_id": "housingherald",
@@ -680,12 +680,12 @@
       "freshness_sla_days": null,
       "event_date_field": "",
       "observed_date_field": "",
-      "item_count": 494,
-      "latest_event_at": "2026-12-01T05:20:14+00:00",
-      "latest_observed_at": "2026-12-01T17:05:15.203030+00:00",
-      "age_days": 0.49,
-      "latest_title": "구로구 우신빌라 재건축조합 법무사·석면 사전조사 업체 선정",
-      "latest_url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63618"
+      "item_count": 507,
+      "latest_event_at": "2026-12-02T10:11:43+00:00",
+      "latest_observed_at": "2026-12-02T22:25:28.543717+00:00",
+      "age_days": 0.51,
+      "latest_title": "“재초환 때문에 주택공급 막힐 것” 성남 분당서 경고 나왔다",
+      "latest_url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63634"
     },
     {
       "source_id": "housing_economy_news",
@@ -703,12 +703,12 @@
       "freshness_sla_days": null,
       "event_date_field": "",
       "observed_date_field": "",
-      "item_count": 1704,
-      "latest_event_at": "2026-12-01T16:50:21+00:00",
-      "latest_observed_at": "2026-12-01T17:05:15.872289+00:00",
-      "age_days": 0.01,
-      "latest_title": "10월 말 기준 전국 미분양 6만7,412호",
-      "latest_url": "https://www.arunews.com/news/articleView.html?idxno=70283"
+      "item_count": 1742,
+      "latest_event_at": "2026-12-02T15:51:34+00:00",
+      "latest_observed_at": "2026-12-02T22:25:30.134733+00:00",
+      "age_days": 0.27,
+      "latest_title": "남산타운 리모델링 조합설립 6번 반려… 중구가 행안부장관상 받은 이유는?",
+      "latest_url": "https://www.arunews.com/news/articleView.html?idxno=70322"
     },
     {
       "source_id": "rcnews_housing",
@@ -728,8 +728,8 @@
       "observed_date_field": "",
       "item_count": 113,
       "latest_event_at": "2026-12-01T09:06:44+00:00",
-      "latest_observed_at": "2026-12-01T17:05:19.850333+00:00",
-      "age_days": 0.33,
+      "latest_observed_at": "2026-12-02T22:25:34.264176+00:00",
+      "age_days": 1.56,
       "latest_title": "‘THE FIRST’ 반포 엠브이, 서울 첫 수직증축 리모델링 착공",
       "latest_url": "http://www.rcnews.co.kr/news/articleView.html?idxno=33566"
     },
@@ -749,12 +749,12 @@
       "freshness_sla_days": null,
       "event_date_field": "",
       "observed_date_field": "",
-      "item_count": 327,
+      "item_count": 341,
       "latest_event_at": "2026-10-30T15:49:28.044073+00:00",
-      "latest_observed_at": "2026-12-01T17:05:19.985573+00:00",
-      "age_days": 32.05,
-      "latest_title": "공공임대·월세 지원 확대…‘고공행진’ 전월세 잡을까",
-      "latest_url": "https://www.hani.co.kr/arti/economy/economy_general/1289860.html"
+      "latest_observed_at": "2026-12-02T22:25:34.552425+00:00",
+      "age_days": 33.28,
+      "latest_title": "정유사에 1조원 세금 투입…석유 최고가격 첫 정산",
+      "latest_url": "https://www.hani.co.kr/arti/economy/economy_general/1290039.html"
     },
     {
       "source_id": "heraldcorp_realestate",
@@ -1120,75 +1120,15 @@
     },
     {
       "reason": "home_verification_requires_official_primary",
-      "source_id": "housing_economy_news",
-      "source": "housing_economy_news",
+      "source_id": "sedaily_realestate",
+      "source": "sedaily_realestate",
       "event_model": "market_context",
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "10월 말 기준 전국 미분양 6만7,412호",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70283",
-      "published_at": "2026-12-01T16:50:21+00:00"
-    },
-    {
-      "reason": "home_verification_requires_official_primary",
-      "source_id": "housing_economy_news",
-      "source": "housing_economy_news",
-      "event_model": "market_context",
-      "verification_state": "market_corroboration_requires_official_source",
-      "verification_role": "market_corroboration",
-      "merge_policy": "cannot_override_official_transaction",
-      "title": "가락미륭아파트 재건축조합 계단실을 이용한 부속실 제연시스템 심의업체 선정 입찰공고",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70282",
-      "published_at": "2026-12-01T16:29:23+00:00"
-    },
-    {
-      "reason": "home_verification_requires_official_primary",
-      "source_id": "housing_economy_news",
-      "source": "housing_economy_news",
-      "event_model": "market_context",
-      "verification_state": "market_corroboration_requires_official_source",
-      "verification_role": "market_corroboration",
-      "merge_policy": "cannot_override_official_transaction",
-      "title": "신림1재정비촉진구역 재개발조합 광고홍보 업무 대행업체 선정 입찰공고",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70281",
-      "published_at": "2026-12-01T16:27:11+00:00"
-    },
-    {
-      "reason": "home_verification_requires_official_primary",
-      "source_id": "housing_economy_news",
-      "source": "housing_economy_news",
-      "event_model": "market_context",
-      "verification_state": "market_corroboration_requires_official_source",
-      "verification_role": "market_corroboration",
-      "merge_policy": "cannot_override_official_transaction",
-      "title": "우신빌라 재건축조합 협력업체(법무사) 선정 입찰공고",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70280",
-      "published_at": "2026-12-01T16:25:21+00:00"
-    },
-    {
-      "reason": "home_verification_requires_official_primary",
-      "source_id": "housing_economy_news",
-      "source": "housing_economy_news",
-      "event_model": "market_context",
-      "verification_state": "market_corroboration_requires_official_source",
-      "verification_role": "market_corroboration",
-      "merge_policy": "cannot_override_official_transaction",
-      "title": "연수·선학 노후계획도시 정비 정책간담회 열려",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70279",
-      "published_at": "2026-12-01T16:10:52+00:00"
-    },
-    {
-      "reason": "home_verification_requires_official_primary",
-      "source_id": "housing_economy_news",
-      "source": "housing_economy_news",
-      "event_model": "market_context",
-      "verification_state": "market_corroboration_requires_official_source",
-      "verification_role": "market_corroboration",
-      "merge_policy": "cannot_override_official_transaction",
-      "title": "IPARK현대산업개발 강민석 대표, 취임 첫 행보는?",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70278",
-      "published_at": "2026-12-01T16:02:27+00:00"
+      "title": "김포~강남 직결·위례신사선 하남 연장에 출근길 바뀌나[코주부]",
+      "url": "https://www.sedaily.com/article/20122071",
+      "published_at": "2026-12-02T21:49:43+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1198,9 +1138,33 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "관리비 0원 믿고 계약했는데 “매달 6만원 내라”…청년들 노린 부동산 허위광고 실태",
-      "url": "https://www.sedaily.com/article/20120988",
-      "published_at": "2026-12-01T16:00:05+00:00"
+      "title": "깊어지는 거래절벽...11월 서울 집합건물 매매 30% 뚝",
+      "url": "https://www.sedaily.com/article/20122014",
+      "published_at": "2026-12-02T21:43:05+00:00"
+    },
+    {
+      "reason": "home_verification_requires_official_primary",
+      "source_id": "sedaily_realestate",
+      "source": "sedaily_realestate",
+      "event_model": "market_context",
+      "verification_state": "market_corroboration_requires_official_source",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "title": "달랑 아파트 한 채 있는데 “종부세 1524만원”…어디 살길래 “제발 집값 좀 잡아주세요”",
+      "url": "https://www.sedaily.com/article/20122067",
+      "published_at": "2026-12-02T21:23:41+00:00"
+    },
+    {
+      "reason": "home_verification_requires_official_primary",
+      "source_id": "sedaily_realestate",
+      "source": "sedaily_realestate",
+      "event_model": "market_context",
+      "verification_state": "market_corroboration_requires_official_source",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "title": "공공이 ‘세 낀 아파트’도 산다…무주택자에 최장 20년 임대 [집슐랭]",
+      "url": "https://www.sedaily.com/article/20122008",
+      "published_at": "2026-12-02T20:15:05+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1210,9 +1174,9 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "강변강서, 시공권 두고 IPARK현산 vs 자이에스앤디 성사",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70277",
-      "published_at": "2026-12-01T15:59:43+00:00"
+      "title": "남산타운 리모델링 조합설립 6번 반려… 중구가 행안부장관상 받은 이유는?",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70322",
+      "published_at": "2026-12-02T15:51:34+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1222,9 +1186,9 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "한국부동산원, ‘부동산테크’ 전면 개편",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70276",
-      "published_at": "2026-12-01T15:53:00+00:00"
+      "title": "미아3구역 가로주택조합 소방·전기·정보통신공사 감리용역 협력업체 선정 입찰공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70320",
+      "published_at": "2026-12-02T15:43:22+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1234,9 +1198,9 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "우신빌라 재건축조합 협력업체(석면 사전조사 및 농도측정(비산측정 포함)) 선정 입찰공고",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70275",
-      "published_at": "2026-12-01T15:30:33+00:00"
+      "title": "목동9단지아파트 재건축사업 토지등소유자 전체회의 대행용역 업체 선정 입찰공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70319",
+      "published_at": "2026-12-02T15:41:00+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1246,9 +1210,9 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "우신빌라 재건축조합 협력업체(소공원 및 지하주차장 장애물 없는 생활환경(BF)인증) 선정 입찰공고",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70274",
-      "published_at": "2026-12-01T15:28:38+00:00"
+      "title": "공덕8구역 재개발조합 설계공모(현상설계) 응모공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70318",
+      "published_at": "2026-12-02T15:39:12+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1258,9 +1222,9 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "오세훈 “공급절벽 해소가 핵심… `31년까지 정비사업 31만호 착공”",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70273",
-      "published_at": "2026-12-01T15:04:33+00:00"
+      "title": "초읍1구역 재개발조합 공사비 검증을 위한 용역업체 선정 입찰공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70317",
+      "published_at": "2026-12-02T15:36:56+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1270,9 +1234,9 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "평촌 꿈마을 민백블럭 통합재건축사업 법무사 선정 입찰공고",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70272",
-      "published_at": "2026-12-01T14:57:29+00:00"
+      "title": "초읍1구역 재개발조합 관리처분계획의 타당성 검증 대행 용역업체 선정 입찰공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70316",
+      "published_at": "2026-12-02T15:35:15+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1282,9 +1246,9 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "광안동373블럭 가로주택사업 명도소송 등 협력업체 선정 입찰공고",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70271",
-      "published_at": "2026-12-01T14:55:33+00:00"
+      "title": "현우산호맨션 소규모재건축조합 시공자 선정 입찰공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70315",
+      "published_at": "2026-12-02T15:33:01+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1294,9 +1258,9 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "군자주공11,12단지 재건축조합 추진위원회 협력업체(법무사) 선정 입찰공고",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70270",
-      "published_at": "2026-12-01T14:53:08+00:00"
+      "title": "여의도진주, DL이앤씨 단독 참여로 유찰… 시공자 재공고",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70314",
+      "published_at": "2026-12-02T14:48:13+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1306,9 +1270,9 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "반포미도1차아파트 재건축조합 시공자 선정 입찰공고(재공고)",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70269",
-      "published_at": "2026-12-01T14:51:19+00:00"
+      "title": "국토부, 집값 띄우기 등 허위거래 막는다",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70313",
+      "published_at": "2026-12-02T14:45:56+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1318,9 +1282,9 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "전농제12구역 재개발조합 법무업무 협력업체 법무사 선정 입찰공고",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70268",
-      "published_at": "2026-12-01T14:49:54+00:00"
+      "title": "여의도 진주아파트 재건축조합 시공자 선정 입찰 재공고(2차)",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70312",
+      "published_at": "2026-12-02T14:36:55+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1330,9 +1294,9 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "전농제12구역 재개발조합 정비기반시설 공사비 및 임대주택 매각금액 산출, 무상양도 매수협의 업무 협력업체 선정 입찰공고",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70267",
-      "published_at": "2026-12-01T14:48:22+00:00"
+      "title": "광진구, 이달 11일 주거정비사업 아카데미 개최",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70311",
+      "published_at": "2026-12-02T14:30:36+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1342,9 +1306,9 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "원대동1가 가로주택조합 시공자 우선협상대상자 선정 입찰공고",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70266",
-      "published_at": "2026-12-01T14:45:59+00:00"
+      "title": "범일1구역, 재개발 추진위원회 승인",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70310",
+      "published_at": "2026-12-02T14:15:40+00:00"
     },
     {
       "reason": "home_verification_requires_official_primary",
@@ -1354,9 +1318,45 @@
       "verification_state": "market_corroboration_requires_official_source",
       "verification_role": "market_corroboration",
       "merge_policy": "cannot_override_official_transaction",
-      "title": "목화아파트 재건축조합 임대주택 매매가격 산정 및 협의 등 협력업체 선정 입찰공고",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70265",
-      "published_at": "2026-12-01T14:44:36+00:00"
+      "title": "익산 청솔아파트, 공사 중단 위기 딛고 준공인가",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70309",
+      "published_at": "2026-12-02T14:01:33+00:00"
+    },
+    {
+      "reason": "home_verification_requires_official_primary",
+      "source_id": "housing_economy_news",
+      "source": "housing_economy_news",
+      "event_model": "market_context",
+      "verification_state": "market_corroboration_requires_official_source",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "title": "염창우성1·2차·삼천리, 재건축 추정비례율 102.46% 산정",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70308",
+      "published_at": "2026-12-02T13:49:33+00:00"
+    },
+    {
+      "reason": "home_verification_requires_official_primary",
+      "source_id": "housing_economy_news",
+      "source": "housing_economy_news",
+      "event_model": "market_context",
+      "verification_state": "market_corroboration_requires_official_source",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "title": "LH, 내년 역대 최대 규모 64조8,000억원 투자계획 수립",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70307",
+      "published_at": "2026-12-02T13:48:06+00:00"
+    },
+    {
+      "reason": "home_verification_requires_official_primary",
+      "source_id": "housing_economy_news",
+      "source": "housing_economy_news",
+      "event_model": "market_context",
+      "verification_state": "market_corroboration_requires_official_source",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "title": "GS건설, 송파한양2차 재건축 공급계약 체결",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70305",
+      "published_at": "2026-12-02T13:21:18+00:00"
     }
   ]
 }
