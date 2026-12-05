@@ -1,0 +1,722 @@
+{
+  "date": "2026-12-05",
+  "category": "home",
+  "article_count": 100,
+  "source_count": 6,
+  "matched_count": 98,
+  "top_entities": [
+    {
+      "name": "keyword",
+      "count": 226
+    },
+    {
+      "name": "district",
+      "count": 110
+    },
+    {
+      "name": "project",
+      "count": 56
+    },
+    {
+      "name": "complex",
+      "count": 14
+    }
+  ],
+  "sources": {
+    "hani_economy": 11,
+    "mk_realestate": 36,
+    "hankyung_realestate": 13,
+    "sedaily_realestate": 7,
+    "housing_economy_news": 26,
+    "housingherald": 7
+  },
+  "generated_at": "2026-12-05T08:50:08.953180+00:00",
+  "articles": [
+    {
+      "event_model_payload": {
+        "title": "청년 가구 빚 1억 넘었다…“주택 구입·전월세 보증금 대출 특히 증가”",
+        "source_url": "https://www.hani.co.kr/arti/economy/economy_general/1290448.html"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "GTX-D·E·F 본격 추진…‘5극3특’ 중심 5차 철도망 계획 공개",
+        "source_url": "https://www.hani.co.kr/arti/economy/economy_general/1290507.html"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "코스피 급락에 3분기 증권사 순이익 60%↓",
+        "source_url": "https://www.hani.co.kr/arti/economy/finance/1290508.html"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "낸드, 최대 매출 찍었지만…소비자용 가격은 2년 만에 내리막",
+        "source_url": "https://www.hani.co.kr/arti/economy/global/1290533.html"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "3분기 금융·부동산 중심 서비스업 대출 21.4조↑...4년 만에 최대",
+        "source_url": "https://www.hani.co.kr/arti/economy/economy_general/1290562.html"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "극한 폭염·탄소 규제 겹치면…2028년 국내총생산 2.5% 감소",
+        "source_url": "https://www.hani.co.kr/arti/economy/economy_general/1290567.html"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "코스피 5% 급락 마감…삼성전자 6%↓ 하이닉스 6.2%↓",
+        "source_url": "https://www.hani.co.kr/arti/economy/finance/1290586.html"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "\"내 생애 재건축 될까 했는데\"…요즘 분위기 확 달라진 동네 [이슬기의 새집다오]",
+        "published_date": "2026-12-05T01:30:02",
+        "source_url": "https://www.hankyung.com/article/2026120377776"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "보증금 3000만원부터 22억까지…실버타운 가격 뜯어보니 [집 100세 시대]",
+        "published_date": "2026-12-05T00:00:12",
+        "source_url": "https://www.hankyung.com/article/202612036270i"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "부동산에 갇힌 노후자산…'집 부자, 현금 빈곤'의 덫",
+        "published_date": "2026-12-04T23:00:02",
+        "source_url": "https://www.hankyung.com/article/202611233585i"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "“우리 동네도 GTX 들어올까”…103조 규모 신규 철도망 청사진 공개[코주부]",
+        "published_date": "2026-12-04T21:45:25",
+        "source_url": "https://www.sedaily.com/article/20123099"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "평당 1억 육박해도 시세보다 20억 싸다…반포124 청약 돌입[집슐랭]",
+        "published_date": "2026-12-04T21:44:32",
+        "source_url": "https://www.sedaily.com/article/20123098"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "DL이앤씨, 부산 광안A구역 재개발 공사도급계약 공시",
+        "published_date": "2026-12-04T15:14:13",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70407"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "현대건설, 5.5조원 규모 압구정3구역 공사계약 체결… 재건축 본격화",
+        "published_date": "2026-12-04T14:46:14",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70406"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "홍제4구역, 구역지정 1년 만에 조합설립인가… 재개발 속도전",
+        "published_date": "2026-12-04T14:04:28",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70405"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "반포동 삼호가든5차, 최고 35층·316세대로 재건축",
+        "published_date": "2026-12-04T13:56:08",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70397"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "가오동1구역 재건축조합 매도청구 및 명도소송(변호사) 선정 입찰공고",
+        "published_date": "2026-12-04T13:33:04",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70404"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "수택A구역 도심복합개발사업 추진위원회 시공사 업무협약(MOU)을 위한 입찰공고",
+        "published_date": "2026-12-04T13:31:32",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70403"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "도마·변동1재정비촉진구역 재개발조합 임대주택 포괄양수자 선정 입찰(재)공고",
+        "published_date": "2026-12-04T13:29:31",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70402"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "호반 프리미엄 라인 첫 단지 ‘호반써밋 에디션 위례’ 분양",
+        "published_date": "2026-12-04T13:27:58",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70399"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "신내5단지 재건축추진위원회 도시계획업체 선정 입찰공고",
+        "published_date": "2026-12-04T13:27:27",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70401"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "천호4촉진구역 도시환경정비사업조합 보유 아파트(보류지) 매각 입찰공고",
+        "published_date": "2026-12-04T13:21:41",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70400"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "용산구 청파동1가 97-35, 최고 25층 1,285세대로 재개발",
+        "published_date": "2026-12-04T12:50:21",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70398"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "목동한신청구, 입찰조건 변경해 리모델링 시공자 선정 도전",
+        "published_date": "2026-12-04T12:30:21",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70396"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "분당서 ‘재초환 폐지·개선’ 재차 목소리… “주택공급에도 악재”",
+        "published_date": "2026-12-04T12:27:43",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70395"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "‘사업 지연’ 오류동 현대연립, 사업성 개선으로 재건축 본궤도",
+        "published_date": "2026-12-04T12:13:08",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70394"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "부산 주례1구역, 재건축 시공자 선정 재도전",
+        "published_date": "2026-12-04T12:01:20",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70393"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "‘내방역 역세권 활성화사업’ 통합심의 통과",
+        "published_date": "2026-12-04T10:55:24",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70392"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "인천시청역 금호아파트 재건축 추진위원회 승인",
+        "published_date": "2026-12-04T10:39:01",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70391"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "진주봉황아파트 소규모재건축조합 이주관리 및 범죄예방 용역업체 선정 입찰공고",
+        "published_date": "2026-12-04T10:32:50",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70390"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "삼우3차아파트 가로주택조합 협력업체[건설사업관리용역(CM)]선정 입찰공고",
+        "published_date": "2026-12-04T10:30:41",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70389"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "시민공원주변 재정비촉진지구 촉진3구역 재개발조합 협력업체[토양정화검증[감리]용역]선정 입찰공고",
+        "published_date": "2026-12-04T10:28:20",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70388"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "소사본동 283-46번지 일원 가로주택조합 분양홍보관 시공업체 선정 공고",
+        "published_date": "2026-12-04T10:26:55",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70387"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "[1기 신도시, 다시 뛴다 | 평촌] 2차 구역, 정비물량이 관건… 국토부 12월 발표에 쏠린 눈",
+        "published_date": "2026-12-04T10:19:30",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70383"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "[1기 신도시, 다시 뛴다 | 평촌] ‘교육 일번지’ 평촌, 노후계획도시정비로 명품 주거지 재도약",
+        "published_date": "2026-12-04T10:19:24",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70381"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "진주봉황아파트 소규모재건축조합 감정평가 용역업체 선정 입찰공고",
+        "published_date": "2026-12-04T10:19:20",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70385"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "석남역 석남동 490번지 일원 가로주택조합 단위세대 인테리어 설계 용역업체 선정 입찰공고",
+        "published_date": "2026-12-04T10:17:46",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70384"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "‘1조7,790억원’ 미아2구역, 시공자 2차 현설에 삼성물산만",
+        "published_date": "2026-12-04T10:15:44",
+        "source_url": "https://www.arunews.com/news/articleView.html?idxno=70382"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "서울 지하철 2호선 신정지선, 김포까지 연장된다",
+        "published_date": "2026-12-04T09:49:05",
+        "source_url": "https://www.sedaily.com/article/20123055"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "GTX-D·E노선, 기존 도시철도와 겹쳐…달빛철은 예타에 발목 [5차 국가철도망 계획]",
+        "published_date": "2026-12-04T09:17:12",
+        "source_url": "https://www.sedaily.com/article/20123033"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "수도권 지하철 2·6·8호선 연장",
+        "published_date": "2026-12-04T08:54:17",
+        "source_url": "https://www.hankyung.com/article/2026120406341"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "'한경주거문화대상' 주인공들…챔피언스시티·더샵 송도그란테르·힐스테이트 레이크 송도",
+        "published_date": "2026-12-04T08:23:53",
+        "source_url": "https://www.hankyung.com/article/2026120404891"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "반포삼호가든5차·오류동 현대연립 재건축 속도",
+        "published_date": "2026-12-04T08:21:21",
+        "source_url": "https://www.hankyung.com/article/2026120404931"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "'디에이치 반포124' 분양가 9768만원",
+        "published_date": "2026-12-04T08:20:50",
+        "source_url": "https://www.hankyung.com/article/2026120404901"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "\"소득명세서 뽑아오세요\"…강남 아파트 사려다 벌어진 일",
+        "published_date": "2026-12-04T08:19:58",
+        "source_url": "https://www.hankyung.com/article/2026120404961"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "'호반써밋 에디션 위례' 576실 분양",
+        "published_date": "2026-12-04T08:19:11",
+        "source_url": "https://www.hankyung.com/article/2026120404971"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "‘디에이치 반포124’ 분양가 평당 9768만 원 확정…상한제 역대 최고",
+        "published_date": "2026-12-04T08:18:33",
+        "source_url": "https://www.sedaily.com/article/20122968"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "디에이치 반포124 연내 분양한다…3.3㎡당 9768만원",
+        "published_date": "2026-12-04T07:52:21",
+        "source_url": "https://www.hankyung.com/article/202612040389i"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "천호4구역 도시환경정비사업조합  보류지 매각",
+        "published_date": "2026-12-04T05:23:59",
+        "source_url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63651"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "신용산역북측 제1구역 도시환경정비사업조합 사무직원 모집",
+        "published_date": "2026-12-04T05:21:11",
+        "source_url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63650"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "양평12구역 도시환경정비사업조합 사무직원 모집",
+        "published_date": "2026-12-04T05:19:20",
+        "source_url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63649"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "방배15 재건축조합 사무직원 모집",
+        "published_date": "2026-12-04T05:17:24",
+        "source_url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63648"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "주택 증여 시 주의 사항",
+        "published_date": "2026-12-04T04:36:00",
+        "source_url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63546"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "정보, 어디에 올려야 공개한 것일까",
+        "published_date": "2026-12-04T03:16:22",
+        "source_url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63536"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "송파 마천2구역 재개발, 조합창립총회 성료…연내 조합설립 시동",
+        "published_date": "2026-12-04T03:06:49",
+        "source_url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63647"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "부천~강남 55분에서 18분으로…5차 국가철도망 밑그림 나왔다",
+        "published_date": "2026-12-04T02:21:08",
+        "source_url": "https://www.sedaily.com/article/20122772"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
+        "source_url": "https://www.hani.co.kr/arti/economy/economy_general/1290275.html"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "<span>‘한밤 호출’ 이해욱 회장 갑질 논란에…DL이앤씨 “직접 업무 지시 제한”</span>",
+        "source_url": "https://www.hani.co.kr/arti/economy/economy_general/1290311.html"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "서울 아파트값 1년9개월 만에 상승세 멈춰…본격 하락장은 미지수",
+        "source_url": "https://www.hani.co.kr/arti/economy/property/1290358.html"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "자본시장 대전환위 출범…“대주주 1주=일반주주 1주”",
+        "source_url": "https://www.hani.co.kr/arti/economy/finance/1290372.html"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "역대 최장 95주 만에 꺾인 서울 집값…전월세는 불장",
+        "published_date": "2026-12-04T01:25:56",
+        "source_url": "https://www.sedaily.com/article/20122727"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "반포 삼호가든5차 통합심의 통과…168가구서 316가구로",
+        "published_date": "2026-12-04T01:00:13",
+        "source_url": "https://www.hankyung.com/article/202612049020i"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "오류동 현대연립, 층수 제한 완화로 재건축 정상화…25층·529가구로 재건축",
+        "published_date": "2026-12-04T01:00:09",
+        "source_url": "https://www.hankyung.com/article/202612049047i"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "방배동 내방역 역세권 개발 속도…256가구·업무시설 조성",
+        "published_date": "2026-12-04T01:00:06",
+        "source_url": "https://www.hankyung.com/article/202612048999i"
+      }
+    }
+  ],
+  "ontology": {
+    "repo": "HomeRadar",
+    "category": "home",
+    "ontology_version": "0.1.0",
+    "event_model_ids": [
+      "home.auction_signal",
+      "home.listing_inventory",
+      "home.market_context",
+      "home.policy_context",
+      "home.rent_transaction",
+      "home.subscription_notice",
+      "home.transaction_price"
+    ],
+    "event_model_mappings": {
+      "transaction_price": "home.transaction_price",
+      "rent_transaction": "home.rent_transaction",
+      "subscription_notice": "home.subscription_notice",
+      "auction_signal": "home.auction_signal",
+      "policy_context": "home.policy_context",
+      "market_context": "home.market_context",
+      "listing_inventory": "home.listing_inventory"
+    },
+    "entity_type_hints": [
+      "complex",
+      "district",
+      "project",
+      "keyword"
+    ],
+    "source_role_ids": [
+      "backlog_listing_candidate",
+      "backlog_operational_candidate",
+      "market_corroboration",
+      "official_policy_corroboration",
+      "official_primary_auction",
+      "official_primary_subscription",
+      "official_primary_transaction"
+    ],
+    "source_role_mappings": {
+      "molit_apt_transaction": "official_primary_transaction",
+      "molit_apt_rent": "official_primary_transaction",
+      "reb_subscription": "official_primary_subscription",
+      "hankyung_realestate": "market_corroboration",
+      "korea_policy_news": "official_policy_corroboration",
+      "korea_pressrelease_news": "official_policy_corroboration",
+      "asiae_realestate": "market_corroboration",
+      "edaily_realestate": "market_corroboration",
+      "news1_realestate": "market_corroboration",
+      "sedaily_realestate": "market_corroboration",
+      "housingherald": "market_corroboration",
+      "housing_economy_news": "market_corroboration",
+      "rcnews_housing": "market_corroboration",
+      "hani_economy": "market_corroboration",
+      "heraldcorp_realestate": "market_corroboration",
+      "kb_kbland": "backlog_operational_candidate",
+      "naver_land": "backlog_listing_candidate",
+      "r114": "backlog_listing_candidate",
+      "zigbang": "backlog_listing_candidate",
+      "zigbang_browser": "backlog_listing_candidate",
+      "dabang": "backlog_listing_candidate",
+      "onbid_auction": "official_primary_auction",
+      "naver_land_main": "backlog_listing_candidate"
+    },
+    "evidence_policy_ids": [
+      "traceable_url_required",
+      "official_primary_required",
+      "market_context_cannot_override_official"
+    ]
+  },
+  "quality_summary": {
+    "total_sources": 30,
+    "enabled_sources": 11,
+    "tracked_sources": 4,
+    "fresh_sources": 0,
+    "stale_sources": 0,
+    "stale_source_ids": [],
+    "missing_sources": 0,
+    "missing_source_ids": [],
+    "unknown_event_date_sources": 0,
+    "unknown_event_date_source_ids": [],
+    "skipped_sources": 23,
+    "skipped_disabled_sources": 19,
+    "skipped_disabled_source_ids": [
+      "korea_policy_news",
+      "korea_pressrelease_news",
+      "herald_realestate_all",
+      "herald_realestate_policy",
+      "herald_realestate_investment",
+      "herald_realestate_market",
+      "chosunbiz_realestate",
+      "newsdaily_realestate",
+      "asiae_realestate",
+      "edaily_realestate",
+      "news1_realestate",
+      "heraldcorp_realestate",
+      "kb_kbland",
+      "naver_land",
+      "r114",
+      "zigbang",
+      "zigbang_browser",
+      "dabang",
+      "naver_land_main"
+    ],
+    "skipped_missing_env_sources": 4,
+    "skipped_missing_env_source_ids": [
+      "molit_apt_transaction",
+      "molit_apt_rent",
+      "reb_subscription",
+      "onbid_auction"
+    ],
+    "verification_state_count": 6110,
+    "verification_review_sample_count": 20,
+    "daily_review_item_count": 37,
+    "official_primary_status": "blocked_missing_env",
+    "official_primary_sources": 4,
+    "official_primary_fresh_sources": 0,
+    "official_primary_credentialed_sources": 0,
+    "official_primary_blocked_sources": 4,
+    "official_primary_blocked_source_ids": [
+      "molit_apt_transaction",
+      "molit_apt_rent",
+      "reb_subscription",
+      "onbid_auction"
+    ],
+    "official_primary_required_env": [
+      "MOLIT_SERVICE_KEY",
+      "ONBID_API_KEY",
+      "SUBSCRIPTION_API_KEY"
+    ],
+    "corroboration_only_items": 4341,
+    "official_primary_items": 0
+  },
+  "verification_states": {
+    "corroboration_requires_official_source": 1198,
+    "market_corroboration_requires_official_source": 4341,
+    "no_operational_event": 571
+  },
+  "quality_review_items": [
+    {
+      "reason": "official_primary_missing_env",
+      "source_id": "molit_apt_transaction",
+      "source": "MOLIT Apartment Transaction",
+      "event_model": "transaction_price",
+      "required_env": "MOLIT_SERVICE_KEY",
+      "skip_reason": "MOLIT_SERVICE_KEY not set",
+      "detail": "Credentialed official source is skipped until the required environment variable is set."
+    },
+    {
+      "reason": "official_primary_missing_env",
+      "source_id": "molit_apt_rent",
+      "source": "MOLIT Apartment Rent",
+      "event_model": "rent_transaction",
+      "required_env": "MOLIT_SERVICE_KEY",
+      "skip_reason": "MOLIT_SERVICE_KEY not set",
+      "detail": "Credentialed official source is skipped until the required environment variable is set."
+    },
+    {
+      "reason": "official_primary_missing_env",
+      "source_id": "reb_subscription",
+      "source": "Korea Real Estate Board - Subscription Info",
+      "event_model": "subscription_notice",
+      "required_env": "SUBSCRIPTION_API_KEY",
+      "skip_reason": "SUBSCRIPTION_API_KEY not set",
+      "detail": "Credentialed official source is skipped until the required environment variable is set."
+    },
+    {
+      "reason": "disabled_source_gate",
+      "source_id": "korea_policy_news",
+      "source": "Korea Gov - Policy RSS",
+      "event_model": "policy_context",
+      "verification_role": "official_policy_corroboration",
+      "merge_policy": "official_context_only",
+      "skip_reason": "source disabled"
+    },
+    {
+      "reason": "disabled_source_gate",
+      "source_id": "korea_pressrelease_news",
+      "source": "Korea Gov - Press Release RSS",
+      "event_model": "policy_context",
+      "verification_role": "official_policy_corroboration",
+      "merge_policy": "official_context_only",
+      "skip_reason": "source disabled"
+    },
+    {
+      "reason": "disabled_source_gate",
+      "source_id": "asiae_realestate",
+      "source": "Asia Economy - Real Estate",
+      "event_model": "market_context",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "skip_reason": "source disabled"
+    },
+    {
+      "reason": "disabled_source_gate",
+      "source_id": "edaily_realestate",
+      "source": "E-Daily - Real Estate",
+      "event_model": "market_context",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "skip_reason": "source disabled"
+    },
+    {
+      "reason": "disabled_source_gate",
+      "source_id": "news1_realestate",
+      "source": "News1 - Real Estate",
+      "event_model": "market_context",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "skip_reason": "source disabled"
+    },
+    {
+      "reason": "disabled_source_gate",
+      "source_id": "heraldcorp_realestate",
+      "source": "Herald Corp - Real Estate",
+      "event_model": "market_context",
+      "verification_role": "market_corroboration",
+      "merge_policy": "cannot_override_official_transaction",
+      "skip_reason": "source disabled"
+    },
+    {
+      "reason": "disabled_source_gate",
+      "source_id": "kb_kbland",
+      "source": "KB Kookmin Bank - Real Estate Data Hub",
+      "event_model": "listing_inventory",
+      "verification_role": "backlog_operational_candidate",
+      "merge_policy": "backlog_only_until_source_adapter",
+      "skip_reason": "source disabled"
+    },
+    {
+      "reason": "disabled_source_gate",
+      "source_id": "naver_land",
+      "source": "Naver Land",
+      "event_model": "listing_inventory",
+      "verification_role": "backlog_listing_candidate",
+      "merge_policy": "backlog_only_until_tos_review",
+      "skip_reason": "source disabled"
+    },
+    {
+      "reason": "disabled_source_gate",
+      "source_id": "r114",
+      "source": "R114 (부동산114)",
+      "event_model": "listing_inventory",
+      "verification_role": "backlog_listing_candidate",
+      "merge_policy": "backlog_only_until_tos_review",
+      "skip_reason": "source disabled"
+    }
+  ],
+  "warnings": [
+    "official primary HomeRadar sources blocked by missing env (molit_apt_transaction, molit_apt_rent, reb_subscription, onbid_auction; required: MOLIT_SERVICE_KEY, ONBID_API_KEY, SUBSCRIPTION_API_KEY)"
+  ]
+}
